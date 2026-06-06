@@ -9,6 +9,7 @@ IDE: Spyder
 Platform: Anaconda
 Libraries: OpenCV, NumPy
 Classifier: Haar Cascade (haarcascade_frontalface_default.xml)
+
 Working of the Project
 The webcam captures real-time video frames.
 Each frame is converted into grayscale to improve processing efficiency.
@@ -16,12 +17,14 @@ The Haar Cascade classifier scans the frame and detects facial regions.
 Detected faces are marked with bounding boxes.
 The system compares the detected faces with the stored face data of the three registered individuals.
 If a match is found, the corresponding person's identity is displayed; otherwise, the face remains unidentified.
+
 #Features
 Real-time face detection.
 Detection of multiple faces in a frame.
 Recognition of three registered individuals.
 Fast and efficient implementation using OpenCV.
 User-friendly development environment through Spyder and Anaconda.
+
 #Applications
 Attendance management systems.
 Access control and security systems.
