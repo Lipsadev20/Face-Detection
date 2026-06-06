@@ -159,17 +159,3 @@ python face_detection.py
 
 ---
 
-## 👩‍💻 Author
-
-**Lipsa Behera**
-
-B.Tech Student | AI/ML Enthusiast | Computer Vision Developer
-
-### Connect with Me
-
-- LinkedIn: [Your LinkedIn Profile]
-- GitHub: [Your GitHub Profile]
-
----
-
-⭐ If you found this project useful, consider giving it a star!
