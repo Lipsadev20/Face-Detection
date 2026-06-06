@@ -3,7 +3,7 @@ This project is a Face Detection System developed using Python and implemented i
 
 The project is designed to recognize and detect the faces of three specific individuals. For face detection, the Haar Cascade Classifier provided by OpenCV was used. The model relies on the haarcascade_frontalface_default.xml file, a pre-trained classifier that detects frontal human faces by identifying facial features such as the eyes, nose, and mouth.
 
-Technologies Used
+#Technologies Used
 Programming Language: Python
 IDE: Spyder
 Platform: Anaconda
@@ -16,13 +16,13 @@ The Haar Cascade classifier scans the frame and detects facial regions.
 Detected faces are marked with bounding boxes.
 The system compares the detected faces with the stored face data of the three registered individuals.
 If a match is found, the corresponding person's identity is displayed; otherwise, the face remains unidentified.
-Features
+#Features
 Real-time face detection.
 Detection of multiple faces in a frame.
 Recognition of three registered individuals.
 Fast and efficient implementation using OpenCV.
 User-friendly development environment through Spyder and Anaconda.
-Applications
+#Applications
 Attendance management systems.
 Access control and security systems.
 Smart surveillance applications.
